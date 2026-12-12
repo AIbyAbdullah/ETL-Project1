@@ -1,0 +1,19 @@
+
+---------------- New Run ----------------
+2026-12-12-18:50:53 : Extraction started
+2026-12-12-18:50:56 : Extraction completed
+2026-12-12-18:50:56 : Transform started
+2026-12-12-18:50:56 : Transform completed
+2026-12-12-18:50:56 : Loading started
+2026-12-12-18:51:00 : Loading completed
+
+---------------- New Run ----------------
+2026-12-12-19:03:37 : Extraction started
+2026-12-12-19:03:37 : Error Detection - Error found: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks (Caused by NameResolutionError("HTTPSConnection(host='web.archive.org', port=443): Failed to resolve 'web.archive.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12-19:03:37 : Retry - Trying again, attempt number 1
+2026-12-12-19:03:37 : Extraction started
+2026-12-12-19:03:37 : Error Detection - Error found: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks (Caused by NameResolutionError("HTTPSConnection(host='web.archive.org', port=443): Failed to resolve 'web.archive.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12-19:03:37 : Retry - Trying again, attempt number 2
+2026-12-12-19:03:37 : Extraction started
+2026-12-12-19:03:37 : Error Detection - Error found: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks (Caused by NameResolutionError("HTTPSConnection(host='web.archive.org', port=443): Failed to resolve 'web.archive.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12-19:03:37 : Retry - Trying again, attempt number 3

@@ -1,0 +1,4 @@
+env/
+__pycache__/
+banks.db
+etl-with-python-main.zip
